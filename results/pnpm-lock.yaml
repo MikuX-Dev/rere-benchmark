@@ -52,8 +52,8 @@ importers:
         specifier: 7.29.7
         version: 7.29.7(@babel/core@8.1.4)
       '@babel/runtime':
-        specifier: 7.29.10
-        version: 7.29.10
+        specifier: 7.29.13
+        version: 7.29.13
       '@ember/app-tsconfig':
         specifier: 2.0.0
         version: 2.0.0
@@ -768,8 +768,8 @@ packages:
   '@babel/runtime@7.12.18':
     resolution: {integrity: sha512-BogPQ7ciE6SYAUPtlm9tWbgI9+2AgqSam6QivMgXgAT+fKbgppaj4ZX15MHeLC1PVF5sNk70huBu20XxWOs8Cg==}
 
-  '@babel/runtime@7.29.10':
-    resolution: {integrity: sha512-NpugTzbKgGrNe45Ui32cN8vCFFMxVtP/9rtfwv0nP5FRDAjvYBxJcLVpYA9mr1jxP6cnIT7x9LUzuDTbWYYNRA==}
+  '@babel/runtime@7.29.13':
+    resolution: {integrity: sha512-v+oN26xP4YIlQsbQ/CbTH1WG5m/l/DjKKZNy/Kp3f/AFvbgt7Em/D0FeMM3O2hX0YzeN2M16W8lOpyhIkfCBcQ==}
     engines: {node: '>=6.9.0'}
 
   '@babel/template@7.29.7':
@@ -6304,7 +6304,7 @@ snapshots:
     dependencies:
       regenerator-runtime: 0.13.11
 
-  '@babel/runtime@7.29.10': {}
+  '@babel/runtime@7.29.13': {}
 
   '@babel/template@7.29.7':
     dependencies:
@@ -8550,7 +8550,7 @@ snapshots:
 
   ember-primitives@0.53.1(@babel/core@8.1.4)(@ember/test-helpers@5.4.3(@babel/core@8.1.4))(@ember/test-waiters@4.1.2)(@glimmer/component@2.1.1)(@glint/template@1.7.8)(ember-modifier@4.3.0(@babel/core@8.1.4))(ember-resources@7.1.0(@glimmer/component@2.1.1)(@glint/template@1.7.8)):
     dependencies:
-      '@babel/runtime': 7.29.10
+      '@babel/runtime': 7.29.13
       '@ember/test-waiters': 4.1.2
       '@embroider/addon-shim': 1.10.2
       '@embroider/macros': 1.20.5(@babel/core@8.1.4)(@glint/template@1.7.8)
@@ -8576,7 +8576,7 @@ snapshots:
 
   ember-primitives@0.55.2(@babel/core@8.1.4)(@ember/test-helpers@5.4.3(@babel/core@8.1.4))(@ember/test-waiters@4.1.2)(@glimmer/component@2.1.1)(@glint/template@1.7.8)(ember-modifier@4.3.0(@babel/core@8.1.4))(ember-resources@7.1.0(@glimmer/component@2.1.1)(@glint/template@1.7.8)):
     dependencies:
-      '@babel/runtime': 7.29.10
+      '@babel/runtime': 7.29.13
       '@ember/test-waiters': 4.1.2
       '@embroider/addon-shim': 1.10.2
       '@floating-ui/dom': 1.8.0
